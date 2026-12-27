@@ -2,18 +2,18 @@
 
 class Header extends HTMLElement {
     connectedCallback() {
-      this.innerHTML = 
+      this.innerHTML =
         `
 <header id="masthead" class="site-header site-header-white">
     <nav id="primary-navigation" class="site-navigation">
-                
+
         <div class="container">
             <a href="index.html" class="navbar-left main-logo">
-                <img src="assets/img/unicorn-logo-v2.png" height="55">
+                <img src="assets/img/unicorn-logo-ny.png" height="55">
             </a>
 
             <div class="collapse navbar-collapse">
-                
+
                 <ul class="nav navbar-nav navbar-right">
                     <li><a href="index.html">Home</a></li>
                     <li class="dropdown"><a href="#" class="dropdown-toggle" data-toggle="dropdown">Tools<i class="fa fa-caret-down hidden-xs" aria-hidden="true"></i></a>
@@ -33,9 +33,9 @@ class Header extends HTMLElement {
                         </a>
                     </li>
                 </ul>
-                
+
             </div>
-        </div>   
+        </div>
     </nav>
 </header>
         `
@@ -46,7 +46,7 @@ class Header extends HTMLElement {
 
 class Footer extends HTMLElement {
   connectedCallback() {
-    this.innerHTML = 
+    this.innerHTML =
       `
 <footer id="colophon" class="site-footer">
     <div class="copyright">

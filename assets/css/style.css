@@ -1,47 +1,19 @@
-@font-face {
-    font-family: Calleo-Trial;
-    src: url('../../assets/fonts/Calleo-Trial-Regular.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: Calleo-Trial;
-    src: url('../../assets/fonts/Calleo-Trial-Bold.woff2') format('woff2');
-    font-weight: bold;
-    font-style: normal;
-}
-
-@font-face {
-    font-family: Calleo-Trial;
-    src: url('../../assets/fonts/Calleo-Trial-BoldItalic.woff2') format('woff2');
-    font-weight: bold;
-    font-style: italic;
-}
-
-@font-face {
-    font-family: Calleo-Trial;
-    src: url('../../assets/fonts/Calleo-Trial-Italic.woff2') format('woff2');
-    font-weight: normal;
-    font-style: italic;
-}
-
-/* TABLE OF CONTENT 
+/* TABLE OF CONTENT
 *
 * - CUSTOM RESETS
     - Buttons
     - Forms
 * - LAYOUT
-* - HEADER 
+* - HEADER
     - Site Logo
     - Navigation
 * - HERO (BANNER)
 * - HOMEPAGE SECTIONS
-    - Features 
+    - Features
     - Services
-    - Map Feature 
+    - Map Feature
     - Portfolio
-    - Newsletter 
+    - Newsletter
 * - FOOTER
 * - PAGES
     - PORTFOLIO
@@ -128,7 +100,7 @@ p + p {
 
 .btn-green {
     background-color: coral;
-    color: #fff;  
+    color: #fff;
 }
 
 .btn:hover,
@@ -142,11 +114,11 @@ button.btn:focus {
 .btn-gray:hover,
 .btn-gray:focus {
     background-color: coral;
-    color: #fff;    
+    color: #fff;
 }
 
-/* 
- * Forms 
+/*
+ * Forms
  */
 /* Input fields */
 .form-group {
@@ -205,7 +177,7 @@ input[type=radio] {
 
 .checkbox {
     margin: 0;
-} 
+}
 
 .checkbox + .checkbox,
 .radio-btn + .radio-btn {
@@ -223,8 +195,8 @@ input[type=radio] {
 .checkbox [type="checkbox"]:checked + label:before {
     content: '';
     position: absolute;
-    left:0; 
-    width: 20px; 
+    left:0;
+    width: 20px;
     height: 20px;
     background-color: #fff;
     border: 1px solid coral;
@@ -312,7 +284,7 @@ input[type=radio] {
 .radio-btn [type="radio"]:checked + label:before {
     content: '';
     position: absolute;
-    left:0; 
+    left:0;
     top: 50%;
     width: 20px;
     height: 20px;
@@ -409,7 +381,7 @@ select {
 }
 
 .bootstrap-select.btn-group .dropdown-menu.inner {
-    position: static; 
+    position: static;
     float: none;
     border: 0;
     padding: 0;
@@ -421,7 +393,7 @@ select {
 
 .bootstrap-select.open .dropdown-menu {
     display: block;
-    border: 1px solid #26272d; 
+    border: 1px solid #26272d;
     border-radius: 10px;
 }
 
@@ -451,7 +423,7 @@ select {
     border-top: 6px dashed;
     border-top: 6px solid\9;
     border-right: 6px solid transparent;
-    border-left: 6px solid transparent;   
+    border-left: 6px solid transparent;
 }
 
 .bootstrap-select .selected {
@@ -553,8 +525,8 @@ select {
 .accordion .panel-heading a.collapsed:hover,
 .accordion.accordion-gray .panel-heading a.collapsed:hover,
 .accordion .panel-heading a {
-    background-color: coral;   
-    color: #fff; 
+    background-color: coral;
+    color: #fff;
 }
 
 .accordion .panel-heading a.collapsed::after {
@@ -574,7 +546,7 @@ select {
     -webkit-transform: translateY(-50%);
 }
 
-.panel-group .panel-heading+.panel-collapse>.list-group, 
+.panel-group .panel-heading+.panel-collapse>.list-group,
 .panel-group .panel-heading+.panel-collapse>.panel-body {
     border: none;
 }
@@ -633,9 +605,14 @@ html, body {
     height: 100%;
     margin: 0;
     padding: 0;
-    font-family: 'Calleo-Trial', sans-serif;
+    font-family: 'Golos Text', sans-serif;
     font-weight: 400;
     color: #26272d;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Montserrat', sans-serif;
 }
 
 .img-res {
@@ -675,7 +652,7 @@ html, body {
 }
 
 .site-title:hover {
-    color: #26272d;   
+    color: #26272d;
 }
 
 .site-title span {
@@ -697,7 +674,7 @@ html, body {
     display: inline-block;
 }
 
-.navbar-nav > li > a, 
+.navbar-nav > li > a,
 .slicknav_nav > li > a {
     padding: 0;
     font-size: 18px;
@@ -719,17 +696,17 @@ html, body {
     margin-left: 30px;
 }
 
-.nav .open > a, 
-.nav .open > a:focus, 
+.nav .open > a,
+.nav .open > a:focus,
 .nav .open > a:hover,
 .navbar-nav > li > a:hover,
 .navbar-nav > li > a:focus,
 .navbar-nav > li.active > a,
 .navbar-collapse li a:hover,
-.dropdown.open > a, 
+.dropdown.open > a,
 .site-header-white .dropdown.open > a,
-.dropdown-menu a:hover, 
-.dropdown:hover > a, 
+.dropdown-menu a:hover,
+.dropdown:hover > a,
 .dropdown-menu>li>a:focus,
 .dropdown-menu li a:hover,
 .slicknav_nav > li.active a,
@@ -808,8 +785,8 @@ a.nav-dd-item {
 
 /* HERO
 ================================================== */
-.hero { 
-    background: url(../img/wall.jpg) no-repeat center / cover; 
+.hero {
+    background: url(../img/wall.jpg) no-repeat center / cover;
     height: 100%;
     width: 100%;
     display: table;
@@ -947,7 +924,7 @@ a.nav-dd-item {
 .heading-separator {
     position: relative;
     margin: 0;
-    padding-bottom: 70px;
+    padding-bottom: 50px;
 }
 
 .heading-separator:after {
@@ -994,13 +971,13 @@ a.nav-dd-item {
 }
 
 .service-info {
-    font-size: 13px; 
+    font-size: 13px;
 }
 
 /* Section: Map Feature */
 .section-map-feature {
     padding-top: 250px;
-    background: #071021 url(../img/map.png) no-repeat top center / cover; 
+    background: #071021 url(../img/map.png) no-repeat top center / cover;
 }
 
 .section-map-feature h2 {
@@ -1069,8 +1046,8 @@ a.nav-dd-item {
 }
 
 .portfolio-item-title {
-    width: 150px; 
-    top: 15px;  
+    width: 150px;
+    top: 15px;
     transition: left 0.25s ease-in-out, opacity 0.25s ease-in-out;
     -moz-transition: left 0.25s ease-in-out, opacity 0.25s ease-in-out;
     -webkit-transition: left 0.25s ease-in-out, opacity 0.25s ease-in-out;
@@ -1196,7 +1173,7 @@ a.nav-dd-item {
 
 a.twitter-bg {
     color: #55acee;
-    border-color: #55acee; 
+    border-color: #55acee;
 }
 
 a.twitter-bg:hover {
@@ -1251,7 +1228,7 @@ a.linkedin-bg:hover {
     color: #fff;
 }
 
-/* 
+/*
  * Portfolio
  */
 .portfolio-sorting li:nth-child(-n+3){
@@ -1266,8 +1243,8 @@ a.linkedin-bg:hover {
 
 .portfolio-sorting li .active {
     background-color: coral;
-    color: #fff;  
-    box-shadow: none;   
+    color: #fff;
+    box-shadow: none;
 }
 
 #grid {
@@ -1288,7 +1265,7 @@ a.linkedin-bg:hover {
     opacity: 0.3;
 }
 
-/* 
+/*
  * Contact
  */
 /* Section: Contact-us */
@@ -1304,7 +1281,7 @@ a.linkedin-bg:hover {
     margin: 0 0 10px 20px;
     color: #26292c;
     font-size: 18px;
-    font-weight: 400; 
+    font-weight: 400;
 }
 
 .section-contact-us textarea {
@@ -1354,7 +1331,7 @@ a.linkedin-bg:hover {
 /* Source code */
 
 @import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono&display=swap');
-  
+
 .source-code {
     display: block;
     /* font-family: 'IBM Plex Mono', monospace; */
@@ -1511,14 +1488,14 @@ div.spacing {
     width: 60px;
     height: 34px;
   }
-  
+
   /* Hide default HTML checkbox */
   .switch input {
     opacity: 0;
     width: 0;
     height: 0;
   }
-  
+
   /* The slider */
   .slider {
     position: absolute;
@@ -1531,7 +1508,7 @@ div.spacing {
     -webkit-transition: .4s;
     transition: .4s;
   }
-  
+
   .slider:before {
     position: absolute;
     content: "";
@@ -1543,26 +1520,26 @@ div.spacing {
     -webkit-transition: .4s;
     transition: .4s;
   }
-  
+
   input:checked + .slider {
     background-color: coral;
   }
-  
+
   input:focus + .slider {
     box-shadow: 0 0 1px coral;
   }
-  
+
   input:checked + .slider:before {
     -webkit-transform: translateX(26px);
     -ms-transform: translateX(26px);
     transform: translateX(26px);
   }
-  
+
   /* Rounded sliders */
   .slider.round {
     border-radius: 34px;
   }
-  
+
   .slider.round:before {
     border-radius: 50%;
   }
